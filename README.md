@@ -1,0 +1,3 @@
+Run Sim.py and follow the terminal prompts to start the simulation.
+
+The simulation will be stored in the Data Analysis folder which includes the Simulation configuration including timestamp and the Data about the simulation every few seconds. I recommend not running the simulation for more than 45min as that will cause the Data Analysis file to become too large and potentially crash computer. You have been warned!

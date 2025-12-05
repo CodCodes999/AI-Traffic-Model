@@ -1,0 +1,43 @@
+{
+    "AI_Type": "Inaccurate",
+    "Road_Data": {
+        "0": {
+            "Initial_Cars": 19,
+            "Car_Spawn_Rate": 0.2,
+            "Turning_Distribution": {
+                "Left": 17,
+                "Forward": 25,
+                "Right": 58
+            }
+        },
+        "90": {
+            "Initial_Cars": 26,
+            "Car_Spawn_Rate": 0.19,
+            "Turning_Distribution": {
+                "Left": 20,
+                "Forward": 20,
+                "Right": 60
+            }
+        },
+        "180": {
+            "Initial_Cars": 31,
+            "Car_Spawn_Rate": 0.35,
+            "Turning_Distribution": {
+                "Left": 26,
+                "Forward": 11,
+                "Right": 63
+            }
+        },
+        "270": {
+            "Initial_Cars": 21,
+            "Car_Spawn_Rate": 0.24,
+            "Turning_Distribution": {
+                "Left": 44,
+                "Forward": 6,
+                "Right": 50
+            }
+        }
+    },
+    "Simulation_Duration_s": null,
+    "Start_Timestamp": 1764963034.899117
+}
